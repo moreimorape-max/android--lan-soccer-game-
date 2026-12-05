@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#102b22">
+<title>LAN Soccer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><b>LAN SOCCER</b><button id="camera">CAMERA: WIDE</button></header>
+<main><canvas id="game" width="900" height="560"></canvas></main>
+<div class="controls">
+  <div class="pad">
+    <button data-key="up">▲</button>
+    <div><button data-key="left">◀</button><button data-key="down">▼</button><button data-key="right">▶</button></div>
+  </div>
+  <div class="actions">
+    <button class="pass" data-key="pass">PASS</button>
+    <button class="shoot" data-key="shoot">SHOOT</button>
+    <button class="sprint" data-key="sprint">SPRINT</button>
+  </div>
+</div>
+<p id="hint">Move with the arrows. Get close to the ball, then PASS or SHOOT.</p>
+<script src="game.js"></script>
+</body></html>
